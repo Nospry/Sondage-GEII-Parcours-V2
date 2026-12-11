@@ -5,47 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Quiz : quel parcours BUT GEII ?</title>
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--tx:#1b1f2a;--mut:#5d6578;--bd:#dfe3ee;--ac:#3b5bdb;--ese:#7048e8;--aii:#e8590c;--eme:#2b8a3e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14161d;--card:#1e222c;--tx:#eceff6;--mut:#a0a8bb;--bd:#323848;--ac:#748ffc;--ese:#9775fa;--aii:#ff922b;--eme:#51cf66}}
-:root[data-theme="dark"]{--bg:#14161d;--card:#1e222c;--tx:#eceff6;--mut:#a0a8bb;--bd:#323848;--ac:#748ffc;--ese:#9775fa;--aii:#ff922b;--eme:#51cf66}
+:root{--bg:#fafafa;--card:#fff;--tx:#262626;--mut:#737373;--bd:#dbdbdb;--link:#00376b;--grad:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#121212;--tx:#f5f5f5;--mut:#a8a8a8;--bd:#262626;--link:#e0f1ff}}
+:root[data-theme="dark"]{--bg:#000;--card:#121212;--tx:#f5f5f5;--mut:#a8a8a8;--bd:#262626;--link:#e0f1ff}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
-main{max-width:680px;margin:0 auto;padding:20px 16px 40px}
-h1{font-size:1.5rem;margin:0 0 4px}
-h2{margin:0 0 6px}
-h3{margin:14px 0 4px;font-size:1rem}
-.sub{color:var(--mut);margin:0 0 20px}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:20px;margin-bottom:16px}
-.bar{height:6px;background:var(--bd);border-radius:3px;margin-bottom:6px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--ac);transition:width .3s}
-.cnt{color:var(--mut);font-size:.85rem;margin:0 0 14px}
-.q{font-size:1.1rem;font-weight:600;margin:0 0 14px}
-.opt{display:block;width:100%;text-align:left;background:transparent;color:var(--tx);border:1px solid var(--bd);border-radius:10px;padding:12px 14px;margin-bottom:10px;font:inherit;cursor:pointer}
-.opt:hover,.opt:focus-visible{border-color:var(--ac);outline:none}
-.btn{background:transparent;color:var(--ac);border:1px solid var(--ac);border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;cursor:pointer}
-.back{background:none;border:0;color:var(--mut);font:inherit;cursor:pointer;padding:0;margin-top:4px}
-.tag{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:99px;color:#fff;margin-bottom:8px}
-.row{display:flex;align-items:center;gap:10px;margin:8px 0;font-size:.95rem}
-.row b{width:48px}
-.track{flex:1;height:12px;background:var(--bd);border-radius:6px;overflow:hidden}
-.track i{display:block;height:100%}
-.row span{width:42px;text-align:right;color:var(--mut)}
-ul{padding-left:20px;margin:4px 0}
-.pc{border-left:5px solid var(--bd)}
-.qr{text-align:center}
-#qrbox{display:inline-block;background:#fff;padding:12px;border-radius:10px;margin-top:8px}
-.hide{display:none}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.45}
+main{max-width:470px;margin:0 auto;padding:14px 12px 40px}
+h1{font-size:1.35rem;margin:14px 0 4px;font-weight:700}
+h2{font-size:1.1rem;margin:26px 0 12px}
+.sub{color:var(--mut);margin:0 0 16px;font-size:.92rem}
 small{color:var(--mut)}
+.top{display:flex;align-items:center;gap:10px}
+.ring{background:var(--grad);padding:3px;border-radius:50%;width:48px;height:48px;flex:none}
+.ring.sm{width:34px;height:34px;padding:2px;background:#fff}
+.av{background:var(--card);border-radius:50%;width:100%;height:100%;display:grid;place-items:center;border:2px solid var(--card);font-size:1.1rem;color:var(--tx)}
+.story{background:linear-gradient(160deg,#833ab4 0%,#fd1d1d 60%,#fcb045 100%);border-radius:18px;padding:12px 16px 18px;color:#fff;min-height:440px;display:flex;flex-direction:column}
+.segs{display:flex;gap:3px;margin-bottom:12px}
+.segs i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35)}
+.segs i.on{background:#fff}
+.shead{display:flex;align-items:center;gap:8px;font-size:.9rem}
+.shead span{margin-left:auto;opacity:.85;font-size:.8rem}
+.q{font-size:1.45rem;font-weight:700;margin:26px 0 22px;line-height:1.25}
+.opt{display:block;width:100%;text-align:left;background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:14px;padding:13px 15px;margin-bottom:10px;font:inherit;font-weight:500;cursor:pointer;backdrop-filter:blur(6px)}
+.opt:hover,.opt:focus-visible,.opt:active{background:#fff;color:#262626;outline:none}
+.back{background:none;border:0;color:rgba(255,255,255,.85);font:inherit;font-size:.85rem;cursor:pointer;padding:0;margin-top:auto;align-self:flex-start;padding-top:12px}
+.post{background:var(--card);border:1px solid var(--bd);border-radius:12px;margin-bottom:16px;overflow:hidden}
+.phead{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:.9rem}
+.phead .ring{width:38px;height:38px;padding:2px}
+.phead small{display:block;line-height:1.1}
+.pimg{padding:26px 16px;color:#fff;text-align:center}
+.pimg b{display:block;font-size:2.6rem;letter-spacing:1px;line-height:1.1}
+.pimg span{font-size:.95rem;opacity:.95}
+.pbody{padding:12px 14px 14px}
+.pbody p{margin:6px 0}
+.pbody h3{margin:12px 0 2px;font-size:.88rem}
+.pbody ul{margin:2px 0;padding-left:20px}
+.icons{font-size:1.3rem;letter-spacing:10px;margin-bottom:4px}
+.tags{color:var(--link);font-size:.9rem;margin-top:8px}
+.row{display:flex;align-items:center;gap:10px;margin:10px 0;font-size:.9rem}
+.row b{width:44px}
+.track{flex:1;height:10px;background:var(--bd);border-radius:5px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:5px}
+.row span{width:42px;text-align:right;color:var(--mut)}
+.btn{background:var(--grad);color:#fff;border:0;border-radius:10px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer;margin-top:6px}
+.qr{text-align:center;padding:16px}
+#qrbox{display:inline-block;background:#fff;padding:12px;border-radius:12px;margin-top:10px;border:3px solid transparent;background-clip:padding-box,border-box;background-image:linear-gradient(#fff,#fff),var(--grad);background-origin:border-box}
+.hide{display:none}
 </style>
 </head>
 <body>
 <main>
+<div class="top"><div class="ring"><div class="av">⚡</div></div><div><b>geii.orientation</b><br><small>Quiz parcours BUT GEII</small></div></div>
 <h1>Quel parcours BUT GEII est fait pour toi ?</h1>
-<p class="sub">ESE, AII ou EME : 12 questions, réponds au feeling. Les descriptions détaillées des parcours sont en bas de page.</p>
+<p class="sub">ESE, AII ou EME : 12 stories, réponds au feeling. Les descriptions détaillées des parcours sont en bas.</p>
 
-<div id="quiz" class="card">
-  <div class="bar"><i id="prog" style="width:0%"></i></div>
-  <p class="cnt" id="cnt"></p>
+<div id="quiz" class="story">
+  <div class="segs" id="segs"></div>
+  <div class="shead"><div class="ring sm"><div class="av" style="font-size:.8rem">⚡</div></div><b>geii.orientation</b><span id="cnt"></span></div>
   <p class="q" id="qtxt"></p>
   <div id="opts"></div>
   <button class="back" id="backbtn" onclick="back()">← Question précédente</button>
@@ -53,12 +69,12 @@ small{color:var(--mut)}
 
 <div id="result" class="hide"></div>
 
-<h2 style="margin-top:28px">Les 3 parcours en détail</h2>
+<h2>Les 3 parcours en détail</h2>
 <div id="detail"></div>
 
-<div class="card qr">
-  <strong>Partage ce quiz</strong><br>
-  <small>Scanne le QR code pour le faire sur ton téléphone.</small><br>
+<div class="post qr">
+  <strong>Partage en story</strong><br>
+  <small>Scanne le QR code pour faire le quiz sur ton téléphone.</small><br>
   <div id="qrbox"></div>
 </div>
 </main>
@@ -67,19 +83,19 @@ small{color:var(--mut)}
 <script>
 var SHARE_URL = ""; // optionnel : colle ici l’adresse finale de ton site, sinon l’adresse de la page est utilisée
 var P = {
- E:{n:"ESE",full:"Électronique et Systèmes Embarqués",c:"var(--ese)",
+ E:{n:"ESE",full:"Électronique et Systèmes Embarqués",c:"#962fbf",g:"linear-gradient(135deg,#4f5bd5,#962fbf,#d62976)",h:"#électronique #embarqué #IoT #BUTGEII",
   d:"Tu aimes comprendre comment fonctionnent les objets électroniques et les faire vivre avec du code : cartes, microcontrôleurs, capteurs, signaux, communications.",
   study:"Électronique analogique et numérique, conception de cartes (CAO), microcontrôleurs et programmation embarquée en C, FPGA, traitement du signal, capteurs, communications sans fil et réseaux, objets connectés.",
   profil:"Curieux de la technique en détail, à l’aise avec la logique et le code, patient pour mesurer, tester et déboguer.",
   j:["Technicien ou ingénieur en systèmes embarqués","Concepteur d’objets connectés, de drones, de matériel télécoms","Développeur hardware ou firmware","Test et validation de produits électroniques"],
   suite:"Écoles d’ingénieurs (électronique, télécoms, informatique embarquée), licence pro, master."},
- A:{n:"AII",full:"Automatisme et Informatique Industrielle",c:"var(--aii)",
+ A:{n:"AII",full:"Automatisme et Informatique Industrielle",c:"#fa7e1e",g:"linear-gradient(135deg,#feda75,#fa7e1e,#d62976)",h:"#automatisme #robotique #industrie40 #BUTGEII",
   d:"Tu es attiré par les systèmes qui se pilotent tout seuls : automates, robots, supervision, réseaux industriels, avec une bonne dose de programmation.",
   study:"Automatismes et automates programmables, robotique, supervision (SCADA), réseaux et bus industriels, capteurs et actionneurs, informatique industrielle, régulation, sécurité des systèmes, industrie 4.0.",
   profil:"À l’aise pour voir un système dans son ensemble, aimant la logique, la programmation et le côté concret d’une machine qui fonctionne.",
   j:["Automaticien, roboticien","Technicien en intégration et maintenance industrielle","Responsable de ligne de production automatisée","Chargé d’affaires en automatisme"],
   suite:"Écoles d’ingénieurs (automatique, informatique industrielle, mécatronique), licence pro, master."},
- M:{n:"EME",full:"Électricité et Maîtrise de l’Énergie",c:"var(--eme)",
+ M:{n:"EME",full:"Électricité et Maîtrise de l’Énergie",c:"#12b886",g:"linear-gradient(135deg,#a9e34b,#12b886,#1c7ed6)",h:"#énergie #renouvelables #mobilitéélectrique #BUTGEII",
   d:"Tu veux agir sur l’énergie : la produire, la convertir, la stocker et la distribuer, dans une logique de transition énergétique.",
   study:"Électrotechnique, machines électriques, électronique de puissance, réseaux électriques, énergies renouvelables, stockage, efficacité énergétique, bâtiment et mobilité électriques, normes et sécurité.",
   profil:"Attiré par le concret, la physique et les enjeux écologiques, avec le goût des installations, des mesures et du dimensionnement.",
@@ -104,11 +120,15 @@ var Q = [
 var s, i, ans, order;
 var $=function(id){return document.getElementById(id)};
 function shuffle(a){a=a.slice();for(var j=a.length-1;j>0;j--){var k=Math.floor(Math.random()*(j+1));var t=a[j];a[j]=a[k];a[k]=t}return a}
-function start(){ans=[];i=0;order=Q.map(function(q){return shuffle(q[1])});$("result").classList.add("hide");$("quiz").classList.remove("hide");show()}
+function start(){
+  ans=[];i=0;order=Q.map(function(q){return shuffle(q[1])});
+  $("segs").innerHTML=Q.map(function(){return "<i></i>"}).join("");
+  $("result").classList.add("hide");$("quiz").classList.remove("hide");show();
+}
 function show(){
   $("qtxt").textContent=Q[i][0];
-  $("cnt").textContent="Question "+(i+1)+" sur "+Q.length;
-  $("prog").style.width=(i/Q.length*100)+"%";
+  $("cnt").textContent=(i+1)+" / "+Q.length;
+  Array.prototype.forEach.call($("segs").children,function(e,k){e.className=k<=i?"on":""});
   $("backbtn").style.visibility=i>0?"visible":"hidden";
   var o=$("opts");o.innerHTML="";
   order[i].forEach(function(r){
@@ -119,24 +139,28 @@ function show(){
   });
 }
 function back(){if(i>0){i--;show()}}
+function ul(a){return "<ul>"+a.map(function(x){return "<li>"+x+"</li>"}).join("")+"</ul>"}
+function head(p,sub){return '<div class="phead"><div class="ring"><div class="av" style="font-size:.8rem">⚡</div></div><div><b>'+p+'</b><small>'+sub+'</small></div></div>'}
 function finish(){
   $("quiz").classList.add("hide");
   s={E:0,A:0,M:0};ans.forEach(function(k){s[k]++});
   var keys=["E","A","M"],max=Math.max(s.E,s.A,s.M),top=keys.filter(function(k){return s[k]===max});
   var h="";
   if(top.length>1){
-    h+='<div class="card"><h2>Profil mixte : '+top.map(function(k){return P[k].n}).join(" / ")+'</h2><p>Tes réponses se partagent entre plusieurs parcours. Lis les descriptions ci-dessous, discute avec des étudiants et visite les plateaux techniques de ton IUT pour trancher.</p></div>';
+    h+='<div class="post"><div class="pbody"><b>Profil mixte : '+top.map(function(k){return P[k].n}).join(" / ")+'</b><p>Tes réponses se partagent entre plusieurs parcours. Lis les descriptions ci-dessous, discute avec des étudiants et visite les plateaux techniques de ton IUT pour trancher.</p></div></div>';
   }
   top.forEach(function(k){
     var p=P[k];
-    h+='<div class="card"><span class="tag" style="background:'+p.c+'">'+(top.length>1?"Piste":"Ton parcours")+'</span><h2>'+p.n+' : '+p.full+'</h2><p>'+p.d+'</p><strong>Débouchés possibles</strong><ul>'+p.j.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ul></div>';
+    h+='<div class="post">'+head("geii.orientation",top.length>1?"Une piste pour toi":"Ton résultat")
+     +'<div class="pimg" style="background:'+p.g+'"><b>'+p.n+'</b><span>'+p.full+'</span></div>'
+     +'<div class="pbody"><div class="icons">♡ ◯ ➤</div><p><b>'+p.n+'</b> '+p.d+'</p><h3>Débouchés possibles</h3>'+ul(p.j)+'<div class="tags">'+p.h+'</div></div></div>';
   });
-  h+='<div class="card"><strong>Ton profil</strong>';
+  h+='<div class="post">'+head("Ton profil","Répartition de tes réponses")+'<div class="pbody">';
   keys.forEach(function(k){
     var pc=Math.round(s[k]/Q.length*100);
-    h+='<div class="row"><b>'+P[k].n+'</b><div class="track"><i style="width:'+pc+'%;background:'+P[k].c+'"></i></div><span>'+pc+'%</span></div>';
+    h+='<div class="row"><b>'+P[k].n+'</b><div class="track"><i style="width:'+pc+'%;background:'+P[k].g+'"></i></div><span>'+pc+'%</span></div>';
   });
-  h+='<p><small>Ce quiz est une indication, pas un verdict. Renseigne-toi aussi auprès de ton IUT et lors des journées portes ouvertes.</small></p><button class="btn" onclick="start()">Refaire le quiz</button></div>';
+  h+='<p><small>Ce quiz est une indication, pas un verdict. Renseigne-toi aussi auprès de ton IUT et lors des journées portes ouvertes.</small></p><button class="btn" onclick="start()">Refaire le quiz</button></div></div>';
   $("result").innerHTML=h;$("result").classList.remove("hide");
   window.scrollTo(0,0);
 }
@@ -144,11 +168,13 @@ function detail(){
   var h="";
   ["E","A","M"].forEach(function(k){
     var p=P[k];
-    h+='<div class="card pc" style="border-left-color:'+p.c+'"><span class="tag" style="background:'+p.c+'">'+p.n+'</span><h3 style="margin-top:0">'+p.full+'</h3><p>'+p.d+'</p>'
+    h+='<div class="post">'+head(p.n.toLowerCase()+".geii",p.full)
+     +'<div class="pimg" style="background:'+p.g+'"><b>'+p.n+'</b><span>'+p.full+'</span></div>'
+     +'<div class="pbody"><div class="icons">♡ ◯ ➤</div><p><b>'+p.n+'</b> '+p.d+'</p>'
      +'<h3>Ce que tu étudies</h3><p>'+p.study+'</p>'
      +'<h3>Profil type</h3><p>'+p.profil+'</p>'
-     +'<h3>Métiers visés</h3><ul>'+p.j.map(function(x){return "<li>"+x+"</li>"}).join("")+'</ul>'
-     +'<h3>Poursuite d’études</h3><p>'+p.suite+'</p></div>';
+     +'<h3>Métiers visés</h3>'+ul(p.j)
+     +'<h3>Poursuite d’études</h3><p>'+p.suite+'</p><div class="tags">'+p.h+'</div></div></div>';
   });
   h+='<p><small>Le BUT GEII dure 3 ans (bac+3), avec un tronc commun puis une spécialisation en parcours. Les parcours proposés, le moment du choix et les possibilités d’alternance varient selon les IUT : vérifie sur le site de celui qui t’intéresse.</small></p>';
   $("detail").innerHTML=h;
